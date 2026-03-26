@@ -923,6 +923,7 @@ namespace HotelManagementSystem.UI
                         string arrival = item.ArrivalTime.ToString("MM-dd-yyyy");
                         string leaving = item.LeavingTime.ToString("MM-dd-yyyy");
 
+
                         string text =
                             "[" + item.RoomNumber?.Replace(" ", "") + "] " +
                             item.RoomType?.Replace(" ", "") + " " +
